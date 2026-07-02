@@ -9,7 +9,7 @@ from typing import Any, Iterable
 
 from homeassistant.const import CONF_ADDRESS, CONF_DEVICE_ID
 from homeassistant.core import HomeAssistant
-from homeassistant.components.tuya.const import (
+from .tuya_compat import (
     CONF_ACCESS_ID,
     CONF_ACCESS_SECRET,
     CONF_APP_TYPE,
