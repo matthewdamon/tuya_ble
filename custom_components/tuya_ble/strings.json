@@ -34,6 +34,11 @@
         "name": "Push"
       }
     },
+    "cover": {
+      "curtain_motor": {
+        "name": "Curtain"
+      }
+    },
     "number": {
       "brightness": {
         "name": "[%key:component::light::entity_component::_::state_attributes::brightness::name%]"

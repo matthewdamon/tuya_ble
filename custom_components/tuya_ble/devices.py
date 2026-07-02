@@ -300,6 +300,14 @@ devices_database: dict[str, TuyaBLECategoryInfo] = {
             ),
         },
     ),
+    "cl": TuyaBLECategoryInfo(
+        products={
+            "dmpnppa5":  # device product_id
+            TuyaBLEProductInfo(
+                name="Curtain motor",
+            ),
+        },
+    ),
 }
 
 

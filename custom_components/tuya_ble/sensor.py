@@ -305,6 +305,13 @@ mapping: dict[str, TuyaBLECategorySensorMapping] = {
             ],
         },
     ),
+    "cl": TuyaBLECategorySensorMapping(
+        products={
+            "dmpnppa5": [  # Curtain motor
+                TuyaBLEBatteryMapping(dp_id=13),
+            ],
+        },
+    ),
 }
 
 

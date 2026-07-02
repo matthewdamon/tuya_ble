@@ -39,6 +39,11 @@
                 "name": "Push"
             }
         },
+        "cover": {
+            "curtain_motor": {
+                "name": "Curtain"
+            }
+        },
         "number": {
             "brightness": {
                 "name": "Brightness"
